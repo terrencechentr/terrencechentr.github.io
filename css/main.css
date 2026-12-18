@@ -633,6 +633,38 @@ figure.highlight .copy-icon:hover {
   height: auto; /* 高度占满父容器 */
   display: block; /* 确保它是一个块级元素 */
 }
+/* Experience list on the homepage */
+.exp-list {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+.exp-item {
+  padding: 0.6em 0;
+  border-bottom: 1px solid #efefef;
+}
+.exp-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1em;
+}
+.exp-date {
+  font-style: italic;
+  color: var(--c-50);
+  white-space: nowrap;
+}
+.exp-desc {
+  margin-top: 0.2em;
+  color: var(--c-80);
+}
+.exp-list a {
+  color: var(--c-theme);
+}
+.exp-list a:hover {
+  text-decoration: underline;
+}
 @-moz-keyframes enter {
   0% {
     opacity: 0;
