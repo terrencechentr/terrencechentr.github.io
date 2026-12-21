@@ -668,6 +668,15 @@ figure.highlight .copy-icon:hover {
 .pub-title {
   font-weight: 600;
 }
+/* Internship-search note under the biography */
+.hiring-note {
+  color: #dc2626;
+  font-weight: 700;
+}
+.hiring-note a {
+  color: #dc2626;
+  text-decoration: underline;
+}
 @-moz-keyframes enter {
   0% {
     opacity: 0;
